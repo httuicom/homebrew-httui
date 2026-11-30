@@ -1,11 +1,11 @@
 cask "httui" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.4.10"
-  sha256 arm:   "ee63bc1f90478b6f1085ba8f4c3160161084d364476a4ab2071405a371e1020e",
-         intel: "637a2f7cead6510fee911b38cb0e01be44289068da5aaef5c805a521b92e1426"
+  version "0.4.11"
+  sha256 arm:   "5cf56203a4db03e5c3732c5a980be33d2b2b601fb9d7577a6f8e8d065ad48996",
+         intel: "c877d4ac4299c0634e96e63c81ebf07f38269ac0e216b167ef9ba49937959d4f"
 
-  url "https://github.com/httuicom/httui/releases/download/v0.4.10/httui_#{version}_#{arch}.dmg"
+  url "https://github.com/httuicom/httui/releases/download/v0.4.11/httui_#{version}_#{arch}.dmg"
   name "httui notes"
   desc "Desktop markdown editor with executable HTTP/DB blocks"
   homepage "https://github.com/httuicom/httui"
